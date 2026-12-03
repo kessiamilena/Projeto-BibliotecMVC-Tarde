@@ -242,3 +242,5 @@ C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compresse
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\qy2e7xnhdc-{0}-ko3daj774z-ko3daj774z.gz
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\2hbtvpr5ci-{0}-j7hahvgyzd-j7hahvgyzd.gz
 C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\k3629ov4zw-{0}-9p1l5ok7ze-9p1l5ok7ze.gz
+C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\emebqzho89-{0}-59qmy2arsj-59qmy2arsj.gz
+C:\Users\Senaisp\Desktop\Projeto Bibliotec MVC tarde\obj\Debug\net10.0\compressed\skc5rm8h7t-{0}-ff939kvd70-ff939kvd70.gz
